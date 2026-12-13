@@ -1,0 +1,67 @@
+{
+  "scope": "Synthetic pipeline checks only. No observed earthquake data.",
+  "seed": 9623,
+  "n_per_case": 5000,
+  "scenarios": {
+    "null": {
+      "n_test": 877,
+      "n_mw_ge_7": 341,
+      "blocks": 414,
+      "test_fold_counts": [
+        182,
+        162,
+        159,
+        191,
+        183
+      ],
+      "units": "squared magnitude",
+      "worst_gain": 0.00014946133157036078,
+      "joint_radius": 0.003537282627255573,
+      "worst_band": [
+        -0.0033878212956852125,
+        0.0036867439588259337
+      ],
+      "all_lower_endpoints_positive": false
+    },
+    "planted": {
+      "n_test": 877,
+      "n_mw_ge_7": 341,
+      "blocks": 414,
+      "test_fold_counts": [
+        182,
+        162,
+        159,
+        191,
+        183
+      ],
+      "units": "squared magnitude",
+      "worst_gain": 0.17948394803556975,
+      "joint_radius": 0.002974513726770933,
+      "worst_band": [
+        0.1765094343087988,
+        0.18245846176234068
+      ],
+      "all_lower_endpoints_positive": true
+    },
+    "artifact": {
+      "n_test": 877,
+      "n_mw_ge_7": 341,
+      "blocks": 414,
+      "test_fold_counts": [
+        182,
+        162,
+        159,
+        191,
+        183
+      ],
+      "units": "squared magnitude",
+      "worst_gain": 0.17942403302281956,
+      "joint_radius": 0.0029796530679438715,
+      "worst_band": [
+        0.1764443799548757,
+        0.18240368609076343
+      ],
+      "all_lower_endpoints_positive": true
+    }
+  }
+}

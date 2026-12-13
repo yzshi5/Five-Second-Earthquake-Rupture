@@ -1,0 +1,99 @@
+{
+  "scope": "SCARDEC only, before matching. Header Mw is descriptive and never a predictor or a Global CMT label.",
+  "definitions": {
+    "pass": "Both reconstructions pass prepare.bin_prefix.",
+    "end_gap": "Only the final gap, from the last retained sample to 5 s, exceeds 0.25 s.",
+    "zero_4_to_5": "Coverage passes but integrated nonnegative moment rate over 4-5 s is zero."
+  },
+  "input_manifest_sha256": "f7a8bae6368be379bed174546947b8c48a5e6d3c3b76e20aa5130cbb0a467f87",
+  "overall": {
+    "events": 4364,
+    "passed": 3417,
+    "fraction_passed": 0.783,
+    "excluded": {
+      "end_gap": 437,
+      "zero_4_to_5": 510
+    }
+  },
+  "average / optimal": {
+    "end_gap / end_gap": 437,
+    "pass / pass": 3417,
+    "pass / zero_4_to_5": 507,
+    "zero_4_to_5 / zero_4_to_5": 3
+  },
+  "by_year": {
+    "1992-2014": {
+      "events": 2973,
+      "passed": 2374,
+      "fraction_passed": 0.79852,
+      "excluded": {
+        "end_gap": 279,
+        "zero_4_to_5": 320
+      }
+    },
+    "2015-2018": {
+      "events": 556,
+      "passed": 423,
+      "fraction_passed": 0.76079,
+      "excluded": {
+        "end_gap": 58,
+        "zero_4_to_5": 75
+      }
+    },
+    "2019-2024": {
+      "events": 835,
+      "passed": 620,
+      "fraction_passed": 0.74251,
+      "excluded": {
+        "end_gap": 100,
+        "zero_4_to_5": 115
+      }
+    }
+  },
+  "by_scardec_mw": {
+    "6 <= Mw < 6.5": {
+      "events": 2019,
+      "passed": 1617,
+      "fraction_passed": 0.80089,
+      "excluded": {
+        "end_gap": 163,
+        "zero_4_to_5": 239
+      }
+    },
+    "6.5 <= Mw < 7": {
+      "events": 815,
+      "passed": 776,
+      "fraction_passed": 0.95215,
+      "excluded": {
+        "end_gap": 5,
+        "zero_4_to_5": 34
+      }
+    },
+    "7 <= Mw < 8": {
+      "events": 361,
+      "passed": 355,
+      "fraction_passed": 0.98338,
+      "excluded": {
+        "end_gap": 1,
+        "zero_4_to_5": 5
+      }
+    },
+    "Mw < 6": {
+      "events": 1143,
+      "passed": 646,
+      "fraction_passed": 0.56518,
+      "excluded": {
+        "end_gap": 268,
+        "zero_4_to_5": 229
+      }
+    },
+    "Mw >= 8": {
+      "events": 26,
+      "passed": 23,
+      "fraction_passed": 0.88462,
+      "excluded": {
+        "zero_4_to_5": 3
+      }
+    }
+  }
+}

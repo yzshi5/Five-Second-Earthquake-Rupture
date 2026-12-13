@@ -1,0 +1,12 @@
+{
+  "scope": "Same-catalog pilot only. No Global CMT matching.",
+  "target": "(2/3)*(log10(SCARDEC scalar moment in N m)-9.1)",
+  "scardec_events": 4364,
+  "counts": {
+    "included": 3417,
+    "prefix_qc": 947
+  },
+  "maximum_absolute_difference_from_reported_mw_across_pairs": 0.0006163250398723008,
+  "manifest_sha256": "66433ec827f896c6675c2b3ba7ef935084d0b2d1f3bce906e72a7d5af1825b15",
+  "events_sha256": "d5e69ae4d070cd8c04377bb9f4ca77762fba79490685761db8a6a320372c89cb"
+}
