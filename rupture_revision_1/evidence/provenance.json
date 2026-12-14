@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "included": 3409,
+    "prefix_qc": 947,
+    "unmatched": 5,
+    "ambiguous": 3
+  },
+  "manifest_sha256": "ef071a955ed8003b0b78788fda246421dcac29e493ae4e1a174346a4b31c7d1b",
+  "scardec_events": 4364,
+  "gcmt_csv_sha256": "95b45908a5bdfa6f933ec0a51f2da094ae6d2edcdf386e007c8a164dbb9bff83",
+  "gcmt_source": "10.5281/zenodo.21404515, gcmt_1976_2024.csv",
+  "gcmt_rows": 67270
+}
